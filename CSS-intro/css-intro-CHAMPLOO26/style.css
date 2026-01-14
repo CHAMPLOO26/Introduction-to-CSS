@@ -1,0 +1,287 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "Inter", sans-serif;
+  background-color: rgba(245, 245, 247, 1);
+}
+
+header {
+  a {
+    text-decoration: none;
+  }
+
+  li :first-child {
+    margin-right: 60px;
+  }
+
+  .nav {
+    font-weight: 500;
+    font-size: 24px;
+    color: rgba(0, 0, 0, 1);
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+
+  .header-list {
+    width: 1240px;
+    height: 72px;
+    text-align: center;
+
+    list-style: none;
+
+    margin: 0 0 0 280px;
+  }
+  .header-list li {
+    display: inline-block;
+    padding-top: 20px;
+    margin-left: 20px;
+  }
+
+  .logo {
+    margin-right: 30px;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+
+  h1 {
+    text-align: center;
+    color: rgba(255, 255, 255, 1);
+    font-size: 48px;
+    font-weight: 700;
+    font-style: bold;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 130px 0 0 0;
+    margin: 0px;
+  }
+  P {
+    text-align: center;
+    color: rgba(255, 255, 255, 1);
+    font-size: 20px;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  .header-img {
+    background-image: url("22.jpg");
+    width: 1920px;
+    height: 400px;
+  }
+}
+
+.cards {
+  width: 1240px;
+  height: 1262px;
+  margin: 0;
+}
+
+h2 {
+  text-align: center;
+  font-weight: 700;
+  font-style: bold;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  padding: 10px;
+}
+
+.article-1 {
+  width: 360px;
+  height: 472px;
+
+  background: linear-gradient(
+    to top,
+    rgba(255, 255, 255, 1) 50%,
+    rgba(199, 184, 255, 1) 50%
+  );
+}
+.article-2 {
+  width: 360px;
+  height: 472px;
+  background: linear-gradient(
+    to top,
+    rgba(255, 255, 255, 1) 50%,
+    rgba(255, 184, 216, 1) 50%
+  );
+}
+
+.article-3 {
+  width: 360px;
+  height: 472px;
+  background: linear-gradient(
+    to top,
+    rgba(255, 255, 255, 1) 50%,
+    rgba(184, 224, 255, 1) 50%
+  );
+}
+
+.article-4 {
+  width: 360px;
+  height: 472px;
+  background: linear-gradient(
+    to top,
+    rgba(255, 255, 255, 1) 50%,
+    rgba(212, 255, 184, 1) 50%
+  );
+}
+
+.article-5 {
+  width: 360px;
+  height: 472px;
+  background: linear-gradient(
+    to top,
+    rgba(255, 255, 255, 1) 50%,
+    rgba(255, 228, 184, 1) 50%
+  );
+}
+
+.article-6 {
+  width: 360px;
+  height: 472px;
+  background: linear-gradient(
+    to top,
+    rgba(255, 255, 255, 1) 50%,
+    rgba(255, 212, 184, 1) 50%
+  );
+}
+
+.cards-1 li {
+  display: inline-block;
+  padding: 10px;
+}
+
+.cards-2 li {
+  display: inline-block;
+  padding: 0 10px 0px 10px;
+}
+
+.card-text {
+  width: 322px;
+  height: 200px;
+  padding: 250px 20px 20px 20px;
+}
+.card-text span {
+  margin-left: 40px;
+}
+
+footer {
+  width: 1920px;
+  height: 403px;
+  background-color: rgba(37, 36, 36, 1);
+}
+
+.info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 1240px;
+  height: 338px;
+  margin-left: 300px;
+}
+
+h4 {
+  color: rgba(255, 255, 255, 1);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.copyright {
+  width: 1920px;
+  height: 55px;
+  background-color: rgba(2, 2, 2, 1);
+
+  text-align: center;
+  padding-top: 5px;
+}
+.copyright-text {
+  color: rgba(134, 134, 139, 1);
+}
+
+.info-text {
+  width: 296px;
+  height: 68px;
+  color: rgba(161, 161, 166, 1);
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  padding: 0 100px 0 0;
+}
+
+.footer-list {
+  color: rgba(161, 161, 166, 1);
+  font-weight: 600;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+
+  padding: 0 100px 0 0;
+}
+
+.footer-list li {
+  padding-bottom: 7px;
+}
+
+.info-address {
+  color: rgba(161, 161, 166, 1);
+  font-weight: 600;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.info-address li {
+  padding-bottom: 10px;
+}
+
+footer {
+  a {
+    color: rgba(161, 161, 166, 1);
+    text-decoration: none;
+  }
+}
+
+span {
+  color: rgba(0, 0, 0, 1);
+  font-weight: 400;
+  font-style: normal;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+time {
+  color: rgba(0, 0, 0, 1);
+  font-weight: 400;
+  font-style: normal;
+  font-size: 13px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+p {
+  color: rgba(0, 0, 0, 1);
+  font-weight: 400;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+h3 {
+  color: rgba(0, 0, 0, 1);
+  font-weight: 600;
+  font-style: normal;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
